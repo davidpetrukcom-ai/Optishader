@@ -1,0 +1,11 @@
+id = "opti_shader"
+name = "OptiShader"
+version = "1.0.0"
+description = "Shader-Performance-Mod für Pojarush: 1-Knopf-Shader-Toggle (K), dynamische Auflösung/Upscaler, Untergrund-Sparmodus mit 5-Block-Puffer und Live-FPS-HUD."
+authors = ["David"]
+api = "0.1"
+side = "client"
+capabilities = ["game-read", "chat", "hud", "storage", "ui", "input", "render", "settings"]
+experimental = ["ui", "input", "render"]
+minecraft = "26.3"
+license = "Mod Test3 License V1.0"
